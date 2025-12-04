@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <title>JavaScriptTest</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Kanit:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+        rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Kanit", sans-serif
+        }
+
+        body {
+            background-image: url(https://images.pexels.com/photos/281260/pexels-photo-281260.jpeg?cs=srgb&dl=pexels-francesco-ungaro-281260.jpg&fm=jpg );
+            background-repeat: no-repeat;
+            background-size: cover;
+
+        }
+
+        .hbdallcontent {
+            height: 60vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .imgcontent {
+
+            display: flex;
+            justify-content: center;
+            height: 400px;
+        }
+
+        .imgcontent img {
+            width: 500px;
+            border-radius: 10px;
+            margin: 0 2rem;
+            transition:
+                border-width 0.3s ease-in-out,
+                border-color 0.3s ease-in-out,
+                transform 0.4s cubic-bezier(0.25, 1, 0.5, 1);
+            will-change: transform;
+
+        }
+
+        .imgcontent img:hover {
+            border-width: 1px;
+            transform: scale(1.05);
+            cursor: pointer;
+        }
+
+        .texthbd {
+
+            height: 20vh;
+            display: flex;
+            
+            justify-content: center;
+        }
+
+        .texthbd h1 {
+            color: white;
+            font-size: 50px;
+            border-radius: 10px;
+           
+        }
+    </style>
+</head>
+
+<body>
+    <div class="hbdallcontent">
+        <div class="imgcontent">
+            <img src="https://i.ibb.co/jkXH16qG/8148e141-0757-4faf-b004-625fd3f8bdf3.jpg"
+                alt="8148e141-0757-4faf-b004-625fd3f8bdf3"></a>
+            <img src="https://i.ibb.co/dwpkspvs/bb19fb76-7b17-4589-8c04-687ddb77a258.jpg"
+                alt="bb19fb76-7b17-4589-8c04-687ddb77a258">
+        </div>
+
+    </div>
+    <div class="texthbd">
+        <div class="hbdtext1">
+            <h1><b>HAPPY BIRTH DAY จ่ะพี่ </b></h1>
+            <h1><i>มีความสุขมากๆเด้อ</i></h1>
+        </div>
+    </div>
+</body>
+
+</html>
